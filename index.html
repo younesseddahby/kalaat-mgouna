@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Kalaât M'Gouna, la ville des roses : vallée des Roses, kasbahs en pisé, gorges du Dadès et festival des roses au cœur du sud-est marocain."
+    />
+    <meta name="keywords" content="Kalaât M'Gouna, vallée des Roses, festival des roses, Dadès, kasbah, Maroc" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Kalaât M'Gouna — La ville des roses</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="conteneur">
+        <a class="logo" href="index.html">
+          <span class="fleur">✿</span>
+          <span>Kalaât M'Gouna<small>Ville des roses</small></span>
+        </a>
+        <button class="burger" onclick="document.querySelector('.topbar ul').classList.toggle('ouvert')" aria-label="Menu">☰</button>
+        <ul>
+          <li><a class="actif" href="index.html">Accueil</a></li>
+          <li><a href="lieux.html">Lieux à visiter</a></li>
+          <li><a href="galerie.html">Galerie</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- ===== Hero ===== -->
+    <div class="hero">
+      <img class="fond" src="images/kasbah-orig.jpg" alt="Kasbah en pisé et palmeraie de Kalaât M'Gouna au coucher du soleil" />
+      <div class="conteneur">
+        <span class="sur">Sud-est du Maroc · Vallée du Dadès</span>
+        <h1>Kalaât M'Gouna,<br />la <em>ville des roses</em></h1>
+        <p>
+          Au pied du Haut Atlas, une petite ville amazighe vit au rythme de la
+          rose de Damas : haies fleuries au printemps, kasbahs en pisé,
+          palmeraies verdoyantes et, chaque mois de mai, le festival des roses.
+        </p>
+        <div class="boutons">
+          <a class="btn btn-rose" href="lieux.html">Découvrir les lieux</a>
+          <a class="btn btn-clair" href="galerie.html">Voir la galerie</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== Chiffres ===== -->
+    <div class="chiffres">
+      <div class="conteneur">
+        <div class="chiffre"><b>Drâa-Tafilalet</b><span>Région</span></div>
+        <div class="chiffre"><b>Tinghir</b><span>Province</span></div>
+        <div class="chiffre"><b>≈ 1 470 m</b><span>Altitude</span></div>
+        <div class="chiffre"><b>Mai</b><span>Festival des roses</span></div>
+      </div>
+    </div>
+
+    <!-- ===== Présentation ===== -->
+    <section>
+      <div class="conteneur duo">
+        <div class="photo">
+          <img src="images/ville.jpg" alt="Entrée de Kalaât M'Gouna, maisons ocre et route de la vallée" />
+          <div class="badge">
+            <b>Terre amazighe</b>
+            <p>Musique et danse ahwash, artisanat et kasbahs en pisé rythment la vie de la ville.</p>
+          </div>
+        </div>
+        <div>
+          <p class="etiquette">Présentation</p>
+          <h2 class="titre">Une oasis de roses entre Atlas et désert</h2>
+          <p>
+            <b>Kalaât M'Gouna</b> est une petite ville de la vallée du Dadès,
+            au pied du Haut Atlas. Chaque printemps, ses haies de
+            <b>roses de Damas</b> fleurissent et sont cueillies à la main, tôt
+            le matin, avant d'être transformées en eau de rose, en huile
+            essentielle et en cosmétiques par les coopératives locales.
+          </p>
+          <p>
+            La ville est aussi connue pour ses <b>kasbahs et ses ksour</b> en
+            terre, sa palmeraie traversée par l'oued M'Goun et son accueil
+            chaleureux, sur la route des mille kasbahs entre Ouarzazate et
+            les gorges du Todra.
+          </p>
+          <ul class="liste-verif">
+            <li>La rose de Damas<span>Une fleur parfumée, symbole de toute la vallée.</span></li>
+            <li>Le patrimoine en pisé<span>Kasbahs et ksour aux murs de terre ocre.</span></li>
+            <li>La culture amazighe<span>Ahwash, artisanat et traditions vivantes.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Lieux à ne pas manquer ===== -->
+    <section style="padding-top:0">
+      <div class="conteneur">
+        <div class="entete">
+          <p class="etiquette">À ne pas manquer</p>
+          <h2 class="titre">Les lieux emblématiques</h2>
+          <p class="intro">Trois paysages, trois ambiances : les champs de roses, la pierre des kasbahs et les falaises du Dadès.</p>
+        </div>
+        <div class="cartes">
+          <article class="carte">
+            <div class="img">
+              <img src="images/oued.jpg" alt="Rosiers en fleurs devant un ksar de la vallée" />
+              <span class="type">Naturel</span>
+            </div>
+            <div class="corps">
+              <h3>La vallée des Roses</h3>
+              <p>Des haies de roses de Damas bordent les champs et les jardins le long de l'oued M'Goun, entre palmiers et villages en pisé.</p>
+              <a class="plus" href="lieux.html#vallee">Découvrir →</a>
+            </div>
+          </article>
+          <article class="carte">
+            <div class="img">
+              <img src="images/kasbah.jpg" alt="Kasbah Itran au-dessus de la verdure de la vallée" />
+              <span class="type">Historique</span>
+            </div>
+            <div class="corps">
+              <h3>Kasbah Itran</h3>
+              <p>Une kasbah en terre restaurée qui domine la vallée : tours crénelées, vue panoramique et mémoire de l'architecture amazighe.</p>
+              <a class="plus" href="lieux.html#kasbah">Découvrir →</a>
+            </div>
+          </article>
+          <article class="carte">
+            <div class="img">
+              <img src="images/dades.jpg" alt="Route en lacets dans les gorges du Dadès" />
+              <span class="type">Naturel</span>
+            </div>
+            <div class="corps">
+              <h3>Les gorges du Dadès</h3>
+              <p>À quelques kilomètres, la route serpente entre des falaises rouges spectaculaires, les fameux « doigts de singe ».</p>
+              <a class="plus" href="lieux.html#dades">Découvrir →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Le voyage de la rose ===== -->
+    <section class="voyage">
+      <div class="conteneur">
+        <div class="entete centre">
+          <p class="etiquette">De la fleur au flacon</p>
+          <h2 class="titre">Le voyage de la rose</h2>
+          <p class="intro">De la cueillette à l'aube jusqu'à l'eau de rose, voici comment la fleur devient le trésor de la vallée.</p>
+        </div>
+        <div class="etapes">
+          <article class="etape">
+            <img src="images/recolte.jpg" alt="Cueillette des roses à la main, tôt le matin" />
+            <div class="corps">
+              <span class="num">01</span>
+              <h3>La cueillette</h3>
+              <p>À l'aube, avant que le soleil ne chauffe, les roses sont cueillies une à une, à la main.</p>
+            </div>
+          </article>
+          <article class="etape">
+            <img src="images/roses-champ.jpg" alt="Tri des pétales de roses fraîchement récoltés" />
+            <div class="corps">
+              <span class="num">02</span>
+              <h3>Le tri</h3>
+              <p>Les pétales sont triés et pesés : il faut des kilos de fleurs pour quelques gouttes d'essence.</p>
+            </div>
+          </article>
+          <article class="etape">
+            <img src="images/distillation.jpg" alt="Unité de distillation de rose à Kalaât M'Gouna" />
+            <div class="corps">
+              <span class="num">03</span>
+              <h3>La distillation</h3>
+              <p>Dans les coopératives, la vapeur d'eau traverse les pétales et emporte leur parfum.</p>
+            </div>
+          </article>
+          <article class="etape">
+            <img src="images/produits.jpg" alt="Pétales séchés et flacons d'huile de rose" />
+            <div class="corps">
+              <span class="num">04</span>
+              <h3>Les produits</h3>
+              <p>Eau de rose, huile essentielle, savons et cosmétiques naturels, vendus au souk et en coopérative.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Festival ===== -->
+    <section class="festival">
+      <img class="fond" src="images/miss-roses.jpg" alt="Miss Roses et sa cour lors du défilé du festival des roses" />
+      <div class="conteneur">
+        <p class="etiquette" style="color:#ffb3cc">Chaque année en mai</p>
+        <h2 class="titre">Le festival des roses</h2>
+        <p>
+          Pour célébrer la récolte, la ville se couvre de fleurs : défilé
+          fleuri, élection de <b>Miss Roses</b>, spectacles folkloriques,
+          ahwash et souk des produits de la rose attirent des visiteurs de
+          tout le Maroc et du monde entier.
+        </p>
+        <ul>
+          <li>✿ Défilé fleuri</li>
+          <li>✿ Élection de Miss Roses</li>
+          <li>✿ Spectacles folkloriques</li>
+          <li>✿ Souk de la rose</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Activités ===== -->
+    <section>
+      <div class="conteneur">
+        <div class="entete">
+          <p class="etiquette">Expériences</p>
+          <h2 class="titre">Quelques activités à faire</h2>
+        </div>
+        <div class="activites">
+          <article class="activite">
+            <h3>Visiter une coopérative</h3>
+            <p>Découvrir la distillation de la rose et repartir avec de l'eau de rose artisanale, directement chez les producteurs.</p>
+          </article>
+          <article class="activite">
+            <h3>Marcher dans les champs</h3>
+            <p>Suivre les sentiers entre les haies de roses, les jardins et la palmeraie, le long de l'oued M'Goun.</p>
+          </article>
+          <article class="activite">
+            <h3>Assister au festival</h3>
+            <p>Venir en mai pour le défilé, l'élection de Miss Roses et les danses ahwash, au cœur de la fête.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Appel à l'action ===== -->
+    <section style="padding-top:0">
+      <div class="conteneur">
+        <div class="cta">
+          <h2>Prêt à découvrir la ville des roses ?</h2>
+          <p>Préparez votre visite : les lieux à voir, la meilleure période et la localisation de la ville.</p>
+          <div class="boutons" style="justify-content:center">
+            <a class="btn btn-rose" href="contact.html">Nous contacter</a>
+            <a class="btn btn-clair" href="https://www.google.com/maps/search/?api=1&query=31.23737,-6.12916" target="_blank" rel="noopener">Localisation sur la carte</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="conteneur">
+        <div class="colonnes">
+          <div>
+            <h3>✿ Kalaât M'Gouna</h3>
+            <p>La ville des roses, au cœur de la vallée du Dadès : nature, patrimoine en pisé et culture amazighe.</p>
+          </div>
+          <div>
+            <h3>Navigation</h3>
+            <ul>
+              <li><a href="index.html">Accueil</a></li>
+              <li><a href="lieux.html">Lieux à visiter</a></li>
+              <li><a href="galerie.html">Galerie</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>À découvrir</h3>
+            <ul>
+              <li><a href="lieux.html#vallee">Vallée des Roses</a></li>
+              <li><a href="lieux.html#kasbah">Kasbah Itran</a></li>
+              <li><a href="lieux.html#dades">Gorges du Dadès</a></li>
+              <li><a href="https://www.google.com/maps/search/?api=1&query=31.23737,-6.12916" target="_blank" rel="noopener">Localisation</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="bas">
+          <span>© 2026 Kalaât M'Gouna — Ville des roses</span>
+          <span>Province de Tinghir · Région Drâa-Tafilalet · Maroc</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
