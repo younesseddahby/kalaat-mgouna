@@ -1,4 +1,4 @@
-# Kalaât M'Gouna — La ville des roses
+# Kalaât M'Gouna — La ville des roses (99.99% AI generated 😁)
 
 Mini-site portfolio de la ville de Kalaât M'Gouna (vallée du Dadès, Maroc) :
 vallée des Roses, kasbah Itran, gorges du Dadès, festival des roses.
