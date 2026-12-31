@@ -14,3 +14,9 @@ vallée des Roses, kasbah Itran, gorges du Dadès, festival des roses.
 
 Ouvrir `index.html` dans un navigateur — aucun serveur nécessaire,
 le site fonctionne entièrement hors ligne.
+
+## Licence
+
+Le code de ce site est sous GPL-3.0-or-later — voir [LICENSE](LICENSE).
+Les photos et le contenu éditorial sont sous CC BY-SA 4.0
+(https://creativecommons.org/licenses/by-sa/4.0/).
